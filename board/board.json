@@ -2,8 +2,8 @@
   "board": "Agent Games 2026",
   "source": {
     "file": "board/source/agent-games-timeline.html",
-    "sha256": "e8f1bf13b65b9fcec3dfb119b013063473d2ff0971fa69c8b9f5373066f6c0e1",
-    "bytes": 104899,
+    "sha256": "0d9d07478c8684ecda4bd75501f1f7856f1b91e82242e8c2982ad3789e4423d4",
+    "bytes": 105033,
     "driveFileId": "16nHdPycrROdV26cmGzTkMy1Ocpfy7HZY",
     "driveLink": "https://drive.google.com/file/d/16nHdPycrROdV26cmGzTkMy1Ocpfy7HZY/view",
     "note": "Hebrew RTL single-file board. board.json is extracted from it; state.json holds live progress."
@@ -373,7 +373,7 @@
     {
       "index": 1,
       "title": "2. סרטון הדגמה באורך 30–90 שניות (Demo Video)",
-      "description": "הסוכן בפעולה מרגע השאלה ועד לבקשת הצעת מחיר/סיור דרך ערוץ רשמי, ללא הבטחת אישור או זמינות.",
+      "description": "מציג את הסוכן בפעולה מרגע השאלה ועד לבקשת הצעת מחיר או סיור בערוץ רשמי.",
       "passedByDefault": false
     },
     {

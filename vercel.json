@@ -11,13 +11,17 @@
           "board/board.json",
           "board/state.json",
           "board/source/agent-games-timeline.html",
-          "openbot/kb/**"
+          "openbot/kb/**",
+          "openbot/competition-preview.html"
         ]
       }
     }
   ],
   "routes": [
-    { "src": "/(.*)", "dest": "/openbot/src/vercel.mjs" }
+    {
+      "src": "/(.*)",
+      "dest": "/openbot/src/vercel.mjs"
+    }
   ],
   "env": {
     "BOARD_WRITE": "0",

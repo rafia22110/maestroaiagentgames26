@@ -15,7 +15,7 @@
 - הרשמה: נסגרת ב־3 בדצמבר, 23:59 PT. בלוח הפרויקט ההרשמה מסומנת כמאושרת; יש לוודא שמייל האישור נגיש.
 - קוד ההטבה אישי, חד־פעמי, מגיע בהזנקה וניתן למימוש עד 8 בדצמבר. לא משתפים אותו.
 
-מקורות: [עמוד האירוע הרשמי ב־Luma](https://luma.com/vg2hvdre), [תיאור Agent Games ב־Agentplace](https://agentplace.io/careers/small-business-ai-builder).
+מקורות: [עמוד האירוע הרשמי ב־Luma](https://luma.com/vg2hvdre), [תיאור Agent Games ב־Agentplace](https://agentplace.io/careers/small-business-ai-builder), [עמוד אירועי Exploratorium הרשמי](https://www.exploratorium.edu/rentals).
 
 ## מיקוד לתחרות
 

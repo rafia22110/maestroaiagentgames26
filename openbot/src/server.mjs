@@ -133,7 +133,7 @@ export function createConciergeServer() {
         return json(res, 200, { ok: true, agent: agentInfo().id, protocolVersion: agentInfo().protocolVersion, kb: `${kb().venues.length} venues` });
       }
 
-      if (pathname === '/competition-preview.html') return serveStatic('/competition-preview.html', res, PROJECT_ROOT);
+      if (pathname === '/competition-preview.html') return serveStatic('/competition-preview.html', res, resolve(here, '..'));
 
       if (pathname === '/agui' && req.method === 'GET') return json(res, 200, agentInfo());
 

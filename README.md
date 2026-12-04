@@ -16,6 +16,8 @@ from the extracted venue data, and the **project task board**.
 Judges: [`SUBMISSION.md`](SUBMISSION.md) maps each official scoring criterion to the artefact that
 satisfies it. Architecture notes: [`docs/OPENBOT_INTEGRATION.md`](docs/OPENBOT_INTEGRATION.md).
 
+**[תוכנית ההפעלה בעברית](docs/HACKATHON_RUNBOOK_HE.md)** — לוח זמנים מתוקן לפי שעת PT הרשמית, סדר פעולות, Skills ותנאי הגשה.
+
 ## Run it
 
 ```bash

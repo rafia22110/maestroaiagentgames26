@@ -2,8 +2,8 @@
   "board": "Agent Games 2026",
   "source": {
     "file": "board/source/agent-games-timeline.html",
-    "sha256": "1d776877cb62771f7a43c8de766115984d093fffe8be6060bc17e901fa61873d",
-    "bytes": 104767,
+    "sha256": "e8f1bf13b65b9fcec3dfb119b013063473d2ff0971fa69c8b9f5373066f6c0e1",
+    "bytes": 104899,
     "driveFileId": "16nHdPycrROdV26cmGzTkMy1Ocpfy7HZY",
     "driveLink": "https://drive.google.com/file/d/16nHdPycrROdV26cmGzTkMy1Ocpfy7HZY/view",
     "note": "Hebrew RTL single-file board. board.json is extracted from it; state.json holds live progress."
@@ -14,9 +14,9 @@
     "registration": "הרשמה מאושרת (Vlad Yanch, 6.11.2026)",
     "judges": "Vlad Yanch (CEO) & Eugene Sorokin (CTO)",
     "venue": "The Exploratorium (Pier 15)",
-    "hackathonStart": "2026-12-04T22:00:00+02:00",
-    "hackathonEnd": "2026-12-07T16:00:00+02:00",
-    "submissionDeadline": "2026-12-07T22:00:00+02:00",
+    "hackathonStart": "2026-12-04T10:00:00+02:00",
+    "hackathonEnd": "2026-12-07T10:00:00+02:00",
+    "submissionDeadline": "2026-12-07T10:00:00+02:00",
     "shortlistAnnouncement": "2026-12-09",
     "winnersAnnouncement": "2026-12-10",
     "judging": [
@@ -29,7 +29,7 @@
       {
         "rank": 2,
         "criterion": "התנהגות סוכנותית",
-        "criterionEn": "שאלה ← המלצה ← תמחור ← סגירה",
+        "criterionEn": "שאלה ← התאמה ← בקשת הצעת מחיר/הזמנה",
         "weight": "25%"
       },
       {
@@ -62,7 +62,7 @@
         {
           "id": "b1",
           "text": "אימות מייל הרשמה מ-Vlad Yanch (6.11) והוספת חלון התחרות ליומן",
-          "description": "4 בדצמבר 22:00 עד 7 בדצמבר 22:00 שעון ישראל",
+          "description": "4 בדצמבר 10:00 עד 7 בדצמבר 10:00 שעון ישראל",
           "note": "נרשמתי — אושר במייל מוולד יאנץ'",
           "tag": "לוגיסטיקה",
           "kind": "core",
@@ -102,8 +102,8 @@
         {
           "id": "b5",
           "text": "בניית Knowledge Base מלא באנגלית עבור ה-Exploratorium (Pier 15)",
-          "description": "Observatory ($9.5k-$12k+, 200 standing/150 seated), East Gallery (450 standing/150 seated), Bundle ($16.5k+), Explainers, Soft Hold לשבועיים",
-          "note": "נתוני האמת כבר רוכזו בלשונית האולמות ולוח המשבצות!",
+          "description": "חללים וקיבולות לפי מקורות; קיבולת עשויה להשתנות, מחיר וזמינות עדכניים מאשרים מול צוות האירועים.",
+          "note": "לשמור מקור ותאריך בדיקה ליד כל עובדה.",
           "tag": "קריטי",
           "kind": "critical",
           "critical": true,
@@ -158,7 +158,7 @@
       "tasks": [
         {
           "id": "d1",
-          "text": "מימוש קוד הפרומו האישי במייל (4.12 בשעה 22:00)",
+          "text": "מימוש קוד הפרומו האישי במייל (4.12 בשעה 10:00)",
           "description": "100% הנחה ב-Agentplace + מודל Luna חינם (אסור לשתף את הקוד!)",
           "note": "",
           "tag": "קריטי",
@@ -178,8 +178,8 @@
         },
         {
           "id": "d3",
-          "text": "הטמעת בסיס הידע המלא של ה-Exploratorium (חבילות, תמחור ונהלים)",
-          "description": "Observatory vs. East Gallery Bundle, הטבות Explainers וצילומים, ומענה מדויק (25% מהציון: מוכן לעסק אמיתי)",
+          "text": "הטמעת בסיס ידע מאומת של ה-Exploratorium (חללים, קיבולות ומדיניות)",
+          "description": "לצרף מקור לכל עובדה; מחירים וזמינות עדכניים מאשרים רק מול צוות האירועים.",
           "note": "",
           "tag": "קריטי",
           "kind": "critical",
@@ -188,8 +188,8 @@
         },
         {
           "id": "d4",
-          "text": "בניית זרימת המרה מלאה (שאלה ← המלצה ← הצעת מחיר ← סגירה)",
-          "description": "איסוף שם, אימייל, סוג אירוע והובלה לסיור ב-Pier 15 או נעילת Soft Hold לשבועיים (25% מהציון)",
+          "text": "בניית זרימת המרה מלאה (שאלה ← התאמה ← בקשת הצעה/סיור)",
+          "description": "לאחר הסכמה, לאסוף את פרטי הקשר המינימליים ולהוביל לטופס הרשמי; לא להבטיח מחיר, זמינות או Soft Hold.",
           "note": "",
           "tag": "קריטי",
           "kind": "critical",
@@ -266,7 +266,7 @@
         {
           "id": "s3",
           "text": "הקלטה ועריכה של סרטון הדגמה (Demo Video) באורך 30–90 שניות",
-          "description": "מומלץ 60–75 שניות: האתר הישן של ה-Exploratorium ← שיחה חיה ← מודולריות לכנס ← סגירת סיור/Soft Hold",
+          "description": "מומלץ 60–75 שניות: בקשת אירוע ← התאמת חלל מבוססת מקור ← אי-הבטחת מחיר/זמינות ← מעבר לטופס האירועים הרשמי",
           "note": "",
           "tag": "חובה",
           "kind": "submit",
@@ -295,8 +295,8 @@
         },
         {
           "id": "s6",
-          "text": "סימון תיבת ההסכמה (Consent Checkbox) ושליחת טופס ההגשה עד 19:00",
-          "description": "3 שעות מרווח ביטחון לפני נעילת ההגשות ב-22:00 + צילום מסך לאישור",
+          "text": "סימון תיבת ההסכמה (Consent Checkbox) ושליחת טופס ההגשה עד 07:00",
+          "description": "3 שעות מרווח ביטחון לפני נעילת ההגשות ב-10:00 + צילום מסך לאישור",
           "note": "",
           "tag": "קריטי",
           "kind": "critical",
@@ -373,7 +373,7 @@
     {
       "index": 1,
       "title": "2. סרטון הדגמה באורך 30–90 שניות (Demo Video)",
-      "description": "מציג את הסוכן בפעולה מרגע השאלה ועד להצעת מחיר וסגירת סיור/הצעה.",
+      "description": "הסוכן בפעולה מרגע השאלה ועד לבקשת הצעת מחיר/סיור דרך ערוץ רשמי, ללא הבטחת אישור או זמינות.",
       "passedByDefault": false
     },
     {

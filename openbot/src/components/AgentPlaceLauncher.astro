@@ -1,0 +1,114 @@
+---
+interface Props {
+  /** Published Agentplace Agent URL. Leave empty while the agent is still being built. */
+  agentUrl?: string;
+  /** ID of the local preview panel shown while no published agent URL is available. */
+  panelId?: string;
+}
+
+const { agentUrl = "", panelId = "bot-panel" } = Astro.props;
+const logo = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAAA3NCSVQICAjb4U/gAAAAyHpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQUDEAABiVfU/RDsMgCHz3K/oJByjWz+kWtzRZtqX//zBsaVqTbRDieeBxhnt91mW+Du/ldZsfNQwtmDjEEgtPAEZsEQFiEMQwOeenkCE2kP1evc3Gtnk+zVtpGXPT299HRRfJJlSUstVKrP2y6UffAWFL05jwzROa+dMO2cXlB596/uKeGFNs/tn5EnuvokIqAlVNkqxI1XyRFBmlGMb/9CXbXj7+l7gpONf/m+RwjfAB9VVacuhJTFIAAAfKSURBVFiF7djbj11VHcDx3++31l5r73Ody5npdDpU00FqubS0VuxABVouQoMoBYMCASREYkTFkGgkESUEHioSjFyqFSNFbgWsjoAPQJEoDyJFWqYipdDSTjvtXM9l7332XlfffTmP+nA+f8H3+Yt7/Qj8P6H/dcB/6wZ10g3qpBvUSTeok25QJ92gTrpBnXBrrWTSg1dWERFH7sA4cGCIsWDnY20KGpuvHQDItRXOwat/cHv+0QgL7sIv89NWLUnShfHfZcaqvO0IqgPD6rzL7LNbi2dd0DpzzSKlg3pj/pWdZuPlwbPbtIyciDJCkbT8J8+IN1x4Kg+aBhIGBWNYgUeJaeA7dhgAiIgDB4DMZM45KaQEtm9fcsXKGQyCfe3lbX2Y3OC1Gw8cPwz3P9k3fUzf8XW15Ql20eW1M8LD398ytGzVrHdc8PKpa3Csb5aE+OuUrFSj+Sl53pLpP39Q+vce21sLbrzgxPW3VdZfVOgdSVectsRDw4FiUDAWA0bKpTygwIEz1hhvOOeSSwQEAOXy57fhT5+FI/vh6Uffv+bm4Td2zb+3m3bPjpTLKYPy6PIkS7jXHABWr/PLzxzRtl4u9qdpDOQ2XW2/fUX69GvESVLQDmV02ZVkwQDAuRezcy8O6mkNQVtwAByAEMGCJfKknQUAwQTn3DnnwGlv4yxrnujbsW1644UnXXnd4N23EHh3cEJcujkqluT0tN/5dDz5EfX0g8otOLhhY7K2MrVhMTy19WOVxWDhzvtGP9wjH39YeWw5XQJbM2AQymADKYpJu1kuMOPb3nsAdABI4L0lIE5E2ijBhQCeo1baiCCshIUdLx7ypnjHN44kMSAG+96pDy7NWi9rh3NS9Kp8/r23w10vTv3o/pIswM+fy85Y0ysjQ9hrNAE2PLWeeyu6ZMXMosWFk05ORRR7XTOeIdHcbLMvKrQgtU4FTHhA5xwj9OgAgHPgFq1xxpL3HsMg9EALceOBnyT3bC99YrSPKFi1Vo4/2bjxuyPfuergq+Pts9YXv/AV/8DeaUlLnNd5ElSKS0RkrQmDUqvVAuRoMR9ZVvnlC8HNF88BBCpjFueIRFTgQoSxIcMUIhJwBwBgPQACOgBSzjDGAmIAAOgIqNmK9+8/vmJV//pNdvXavuWr1eU34PaHGsBbT/xt8a1XtDeMzq0pNaOKpdJRR6ZnWF+z4dDY0InPDX5wxzePC9HjndN5xXqz7qL8tvtyELlnyjMVssGw0lZWMc4QOSfpAACACDxYBAaecMIvs15zBAdOGRXyEoFsxIkMk5AXrROeGgH0NtMZ8KKnWNKQn5gM+4c0EWZxsVqZX4i1DAa01sgSIThjGNejcs9CriEIyOpIK84DHQqT6tiqsizkDEMPiMByoxlDht6CIQg8IE74xRas1VIG3AMpVa+IcG6hZmGOcePBlIpVj6l3wnvfTkAUTci9siFDwwiNxYDZejMpFkIiEtSbqrmC8NpTfQ6cpWqNBFMewjwD541th47mnZEoqKdC2gaWEkITQL/yibWeHGAAknOundZWMcZbpv3unv1n1ybHBo+vq86ezg9OvOlC5t9+o/GtzUc4J4AiZ54ott6GjB2dNGcPNh+5p+Udz8xCSZRm590j986ft3Tm88OTK4MTr/xJMcDGglpTnvzswIGxwfn1wzPbttRzLQUz3koOYds0AajIi9wYRxwJ0aMlCApQziGPW81NV/MfbllW7jV/ean1tbETu+tLokiTpzy3XsY2i5hU5EsK/O7X7eYb5CP3xDfdXpYiMtB6/QX+4J3Za4eHKv35xG686YJ0fC+r9nLE8htTEecU8JIVUw5nLQwI3k5UOxL9xjdTazjnoQOFYBHAWpsz7RwxKnLRKPY0C8W4UOgHxJ5KMYsz8EYGTkCkpRL4aY0H03rtB9fP7Do0EhXdy3+c++JXB+NU/+Luhe2vLu8bbIRB7dTVzVcOUaVq6zMhkfvXO3EkB5T76JSVQ7W+dqpiIQpS5NZpSaWMFjgBWfAAnoAconMOgAVcjD/W8+6bx/Mcjh2KH3p+sO2OOFthJMFVMpvwwCt/TGD03t4mIAwMm0uvqt1+3fRlV1ti/tiBSJSOikBol0ayr39Ips6GobAm2fmbnlx/nNSrt97VWztHEkuU0YKHBn3uE4klbr0mJA/gwXMKBHAN1nk7dkn7roeHnM9Lxf6+RXkAJRY2PI85J4Q+C/MBDLRazZeeOwQAa8pNnaXA4IMJf8rp1fWb5vfv9WetLWUQKps+88zM2Pk9iDkg3PtotbewNIEphFxDhhAxrpRzAVVy0zJccETPgAyQ9Q7B59DOM21sWh3I+4bbRVm20MhyRhJ1Xv77rrkdv/2wWq2kcbZ6nQNwO7bKN6cXFYoyks3HfpVuve/4A48Pf+/e4MrVTW0nR1cE49vLv/91/lbLpy1CDuNPzRAtyBB7Fh895/ySA8ahxGg+N0mBD2posFt+XAAEa4ERcRSITgQsTyuVfv6p03o9aQckeGRAZbledrpH01Ofs+2stWKVOLAPNn7Jrv1M2WBDuWhkaak5K086WY+Ohhs3s/0T6v1/VkZXzv5s+2ih3LaqWFvc9LrsfDtp8VKvG17aH3GZmAWPFLJK5hroQ+z+oQ66QZ10gzrpBnXSDeqkG9RJN6iTblAn/wGL0AqkDPi8tAAAAABJRU5ErkJggg==";
+const connected = Boolean(agentUrl.trim());
+---
+
+<button
+  type="button"
+  class="agentplace-launcher"
+  data-agentplace-launcher
+  data-agent-url={agentUrl}
+  data-panel-id={panelId}
+  aria-label={connected ? "Open Agentplace assistant" : "Open Agentplace assistant preview"}
+  aria-controls={panelId}
+  aria-expanded="false"
+>
+  <span class="agentplace-launcher__mark" aria-hidden="true"><img src={logo} alt="" /></span>
+  <span class="agentplace-launcher__copy">
+    <strong>AGENT PLACE</strong>
+    <small><i aria-hidden="true"></i>{connected ? "OPEN LIVE AGENT" : "PREVIEW · NOT CONNECTED"}</small>
+  </span>
+  <span class="agentplace-launcher__pill" aria-hidden="true">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2v6" />
+      <path d="M16.24 7.76a6 6 0 1 1-8.48 0" />
+    </svg>
+  </span>
+</button>
+
+<style>
+  .agentplace-launcher {
+    position: fixed; right: 22px; bottom: 22px; z-index: 45;
+    display: inline-flex; align-items: center; gap: 12px;
+    min-height: 64px; max-width: calc(100vw - 32px); padding: 8px 16px 8px 8px;
+    border: 1px solid rgba(255,255,255,.34); border-radius: 999px;
+    background:
+      radial-gradient(120% 140% at 18% 12%,rgba(255,255,255,.28),rgba(255,255,255,.04) 46%,rgba(12,14,18,.72)),
+      linear-gradient(135deg,rgba(206,255,0,.24),rgba(14,18,24,.82) 55%,rgba(206,255,0,.14));
+    color: #f4f6f8; cursor: pointer; overflow: hidden; isolation: isolate;
+    backdrop-filter: blur(22px) saturate(190%);
+    box-shadow: 0 14px 32px rgba(0,0,0,.38),0 0 28px rgba(206,255,0,.24),inset 0 1.5px 1.5px rgba(255,255,255,.65),inset 0 -4px 10px rgba(206,255,0,.22),inset 0 0 18px rgba(255,255,255,.12);
+    transition: transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .agentplace-launcher::before {
+    content: ""; position: absolute; inset: 2px 10px auto; height: 44%;
+    border-radius: inherit; background: linear-gradient(180deg,rgba(255,255,255,.52),rgba(255,255,255,.04));
+    pointer-events: none; z-index: 1;
+  }
+  .agentplace-launcher::after {
+    content: ""; position: absolute; top: -40%; left: -60%; width: 55%; height: 180%;
+    background: linear-gradient(105deg,transparent,rgba(255,255,255,.28) 48%,rgba(206,255,0,.22) 55%,transparent);
+    transform: rotate(12deg); pointer-events: none; z-index: 1;
+    animation: agentplace-launcher-sweep 5.5s ease-in-out infinite;
+  }
+  @keyframes agentplace-launcher-sweep {
+    0%,60% { transform: translateX(-40%) rotate(12deg); opacity: 0; }
+    72% { opacity: .9; }
+    100% { transform: translateX(360%) rotate(12deg); opacity: 0; }
+  }
+  .agentplace-launcher:hover {
+    transform: translateY(-2px) scale(1.02); border-color: rgba(255,255,255,.55);
+    box-shadow: 0 18px 38px rgba(0,0,0,.44),0 0 36px rgba(206,255,0,.38),inset 0 2px 2px rgba(255,255,255,.78),inset 0 -5px 12px rgba(206,255,0,.3),inset 0 0 22px rgba(255,255,255,.18);
+  }
+  .agentplace-launcher:active { transform: scale(.97); }
+  .agentplace-launcher:focus-visible { outline: 3px solid #ceff00; outline-offset: 5px; }
+  .agentplace-launcher__mark {
+    position: relative; z-index: 2; display: block; flex: 0 0 40px; width: 40px; height: 40px;
+    overflow: hidden; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.62);
+    background: #ceff00; box-shadow: 0 0 16px rgba(206,255,0,.45),inset 0 1px 2px rgba(255,255,255,.6);
+  }
+  .agentplace-launcher__mark img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .agentplace-launcher__copy { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; text-align: left; }
+  .agentplace-launcher__copy strong { font: 700 .78rem/1.2 Inter,ui-sans-serif,system-ui,sans-serif; letter-spacing: .12em; }
+  .agentplace-launcher__copy small { display: inline-flex; align-items: center; gap: 6px; color: #ceff00; font-size: .62rem; letter-spacing: .055em; }
+  .agentplace-launcher__copy i { width: 6px; height: 6px; border-radius: 50%; background: #ceff00; box-shadow: 0 0 8px #ceff00; animation: agentplace-launcher-pulse 2.2s ease-in-out infinite; }
+  @keyframes agentplace-launcher-pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.2); opacity: .72; } }
+  .agentplace-launcher__pill { position: relative; z-index: 2; display: grid; place-items: center; flex: 0 0 28px; width: 28px; height: 28px; margin-left: 2px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.16); color: #ceff00; box-shadow: inset 0 1px 1px rgba(255,255,255,.55); }
+  @media (max-width: 520px) {
+    .agentplace-launcher { right: 16px; bottom: 16px; min-height: 60px; gap: 9px; padding-right: 13px; }
+    .agentplace-launcher__mark { flex-basis: 38px; width: 38px; height: 38px; }
+    .agentplace-launcher__copy strong { font-size: .72rem; }
+    .agentplace-launcher__copy small { font-size: .57rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .agentplace-launcher, .agentplace-launcher::after, .agentplace-launcher__copy i { animation: none; transition: none; }
+  }
+</style>
+
+<script>
+  const launchers = document.querySelectorAll<HTMLButtonElement>("[data-agentplace-launcher]");
+  launchers.forEach((launcher) => {
+    launcher.addEventListener("click", () => {
+      const agentUrl = launcher.dataset.agentUrl?.trim();
+      if (agentUrl) {
+        window.open(agentUrl, "_blank", "noopener,noreferrer");
+        return;
+      }
+
+      const panelId = launcher.dataset.panelId || "bot-panel";
+      const panel = document.getElementById(panelId);
+      if (!panel) return;
+      const opening = panel.hidden;
+      panel.hidden = !opening;
+      launcher.setAttribute("aria-expanded", String(opening));
+    });
+  });
+</script>

@@ -98,10 +98,11 @@ function readBody(req) {
   });
 }
 
-function serveStatic(pathname, res) {
+function serveStatic(pathname, res, staticRoot = STATIC_DIR) {
+  if (!staticRoot) return json(res, 404, { error: 'not_found', path: pathname });
   const safe = normalize(pathname).replace(/^(\.\.[/\\])+/, '');
-  const target = join(STATIC_DIR, safe === '/' ? 'index.html' : safe);
-  if (!target.startsWith(STATIC_DIR)) return json(res, 403, { error: 'forbidden' });
+  const target = join(staticRoot, safe === '/' ? 'index.html' : safe);
+  if (!target.startsWith(staticRoot)) return json(res, 403, { error: 'forbidden' });
   try {
     const stat = statSync(target);
     if (stat.isDirectory()) return json(res, 404, { error: 'not_found' });
@@ -131,6 +132,8 @@ export function createConciergeServer() {
       if (pathname === '/healthz') {
         return json(res, 200, { ok: true, agent: agentInfo().id, protocolVersion: agentInfo().protocolVersion, kb: `${kb().venues.length} venues` });
       }
+
+      if (pathname === '/competition-preview.html') return serveStatic('/competition-preview.html', res, PROJECT_ROOT);
 
       if (pathname === '/agui' && req.method === 'GET') return json(res, 200, agentInfo());
 
